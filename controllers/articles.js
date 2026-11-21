@@ -1,6 +1,5 @@
 const Article = require('../models/article');
 
-
 const ConflictError = require('../errors/ConflictError');
 const NotFoundError = require('../errors/NotFoundError');
 const ForbiddenError = require('../errors/ForbiddenError')
