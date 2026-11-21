@@ -47,8 +47,8 @@ app.post('/signup',
      celebrate({
         [Segments.BODY]: Joi.object().keys({
             email: Joi.string().email().required(),
-            password: Joi.string().required().required(),
-            username: Joi.string().required().max(30),
+            password: Joi.string().required(),
+            username: Joi.string().min(2).max(30).required(),
         }),
      }), 
      createUser);
