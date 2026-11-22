@@ -21,7 +21,12 @@ const app = express();
 app.use(express.json());
 
 app.use(cors({
-    origin:  ["http://localhost:5173", "http://localhost:5000", "https://scastrillon25.github.io"],
+    origin:  [
+        "http://localhost:5173", 
+        "http://localhost:5000", 
+        "https://scastrillon25.github.io",
+        "http://34.51.110.211"
+    ],
     methods: ["GET", "POST", "PATCH", "DELETE", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"],
 }));
