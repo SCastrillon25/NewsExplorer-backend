@@ -25,7 +25,9 @@ app.use(cors({
         "http://localhost:5173", 
         "http://localhost:5000", 
         "https://scastrillon25.github.io",
-        "http://34.51.110.211"
+        "http://34.51.110.211",
+        "https://www.news-explorer.chickenkiller.com",
+        "https://api-news-explorer.chickenkiller.com",
     ],
     methods: ["GET", "POST", "PATCH", "DELETE", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"],
